@@ -1,0 +1,22 @@
+{
+  "name": "@littlebigstore/scripts",
+  "version": "1.0.0",
+  "description": "Utility scripts for LittleBigStore",
+  "scripts": {
+    "seed": "tsx src/seed.ts",
+    "import-csv": "tsx src/import-csv.ts",
+    "generate-pincodes": "tsx src/generate-pincodes.ts"
+  },
+  "dependencies": {
+    "pg": "^8.11.3",
+    "knex": "^3.0.1",
+    "dotenv": "^16.3.1",
+    "csv-parse": "^5.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
+

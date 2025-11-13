@@ -1,0 +1,7 @@
+sku,title,brand,category,price,mrp,tax_rate,description,image_urls,variants_json,inventory_count
+LBS-000001,Pampers Premium Care Size 1,Pampers,diapering,599,799,12,Super soft diapers for newborns,https://via.placeholder.com/500?text=Pampers1|https://via.placeholder.com/500?text=Pampers1-2,"{""sizes"":[""S"",""M""],""colors"":[""White""]}",50
+LBS-000002,Huggies Wonder Pants Size M,Huggies,diapering,549,699,12,Comfortable pull-up diapers,https://via.placeholder.com/500?text=Huggies1,"{""sizes"":[""M"",""L""],""colors"":[""Blue"",""Pink""]}",75
+LBS-000003,Carter's Baby Bodysuit 3-Pack,Carter's,clothing,899,1299,12,100% cotton bodysuits,https://via.placeholder.com/500?text=Carters1,"{""sizes"":[""0-3M"",""3-6M"",""6-12M""],""colors"":[""White"",""Blue"",""Pink""]}",30
+LBS-000004,Gerber Baby Food Stage 1,Gerber,feeding,199,249,12,Organic pureed baby food,https://via.placeholder.com/500?text=Gerber1,"{""flavors"":[""Apple"",""Banana"",""Carrot""]}",100
+LBS-000005,Fisher-Price Activity Gym,Fisher-Price,toys,1999,2999,12,Interactive play gym for babies,https://via.placeholder.com/500?text=FisherPrice1,"{""colors"":[""Multicolor""]}",20
+

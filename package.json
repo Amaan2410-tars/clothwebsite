@@ -1,0 +1,34 @@
+{
+  "name": "littlebigstore",
+  "version": "1.0.0",
+  "description": "Baby & Kids E-commerce Platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=apps/web-next\" \"npm run dev --workspace=services/api-gateway\"",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "test:unit": "npm run test:unit --workspaces",
+    "test:integration": "npm run test:integration --workspaces",
+    "test:e2e": "npm run test:e2e --workspace=tests/e2e",
+    "lint": "npm run lint --workspaces",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "seed": "npm run seed --workspace=tools/scripts",
+    "migrate": "npm run migrate --workspace=services/api-gateway"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "concurrently": "^8.2.2",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
+
